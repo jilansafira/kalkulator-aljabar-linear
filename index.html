@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PROJEK ALJABAR LINEAR</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./matrix.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header><div class="header-inner"><strong>Aljabar Linear</strong><span class="author">JILAN SAFIRA 140810250070</span></div></header>
+  <main>
+    <h1>PROJEK ALJABAR LINEAR</h1>
+    <p class="intro">Pilih operasi, masukkan nilai matriks, dan lihat hasilnya.</p>
+    <nav aria-label="Operasi">
+      <button type="button" data-operation="rref" aria-pressed="true">RREF</button>
+      <button type="button" data-operation="det" aria-pressed="false">Determinan</button>
+      <button type="button" data-operation="inverse" aria-pressed="false">Invers</button>
+      <button type="button" data-operation="system" aria-pressed="false">SPL</button>
+    </nav>
+    <div class="workspace">
+      <section>
+        <h2 id="input-title">Input matriks</h2>
+        <p id="operation-description" class="muted"></p>
+        <div id="dimensions" class="dimensions"></div>
+        <form id="matrix-form" novalidate>
+          <div id="matrix-input" class="matrix-input"></div>
+          <p class="hint">Angka yang diterima · 2, -3, 0.5, 1/2</p>
+          <div class="actions">
+            <button class="primary" type="submit" id="calculate">Hitung</button>
+            <button type="button" id="reset">Reset</button>
+          </div>
+          <p id="error" role="alert" hidden></p>
+        </form>
+      </section>
+      <section>
+        <h2>Hasil</h2>
+        <div id="result" aria-live="polite"></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
